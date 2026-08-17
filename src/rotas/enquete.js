@@ -15,7 +15,7 @@ const opcoes = [
 router.get("/", (req, res) => {
   // TODO (Tarefa C): responda com status 200 e o objeto { opcoes }.
 
-  res.status(200).json({ erro: opcoes });
+  res.status(200).json({opcoes});
 });
 
 // POST /enquete/voto — corpo { opcao }: incrementa o voto daquela opção.
