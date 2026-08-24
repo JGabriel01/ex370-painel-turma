@@ -8,13 +8,13 @@ const avisos = [];
 let proximoId = 1;
 
 // GET /avisos — lista todos os avisos.
-router.get("/avisos", (req, res) => {
+router.get("/", (req, res) => {
   // TODO (Tarefa A): responda com status 200 e o array `avisos`.
   res.status(200).json(avisos);
 });
 
 // POST /avisos — cria um aviso { titulo, mensagem }.
-router.post("/avisos", (req, res) => {
+router.post("/", (req, res) => {
   // TODO (Tarefa A):
   //  1. Leia titulo e mensagem de req.body.
   //  2. Se faltar titulo OU mensagem, responda 400.
