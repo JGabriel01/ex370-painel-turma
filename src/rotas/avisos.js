@@ -2,7 +2,7 @@ const express = require("express");
 
 const router = express.Router();
 
-// ─── Tarefa A — Avisos ────────────────────────────────────────────────────────
+// ─── Tarefa A — Avisos ───────────────────────────────────────────────────────
 // Armazenamento EM MEMÓRIA (não use banco de dados neste trabalho).
 const avisos = [];
 let proximoId = 1;
